@@ -1,0 +1,293 @@
+{
+  "person": {
+    "name": "Trijeet Halder",
+    "title": "SaaS Developer & AI Automation Engineer",
+    "tagline": "I build intelligent software products, AI-powered workflows and reliable digital systems.",
+    "intro": "I'm a SaaS Developer and AI Automation Engineer focused on building practical software products, intelligent workflows, and scalable web applications. I turn business requirements into reliable digital solutions through full-stack engineering, AI integration, and automation.",
+    "location": "Bangladesh"
+  },
+  "cta": {
+    "explore": "Explore My Work",
+    "resume": "Download Résumé",
+    "contact": "Let's Work Together"
+  },
+  "contact": {
+    "email": null,
+    "phone": null,
+    "github": "https://github.com/Tri-the-coder",
+    "linkedin": null,
+    "links": [
+      {
+        "label": "Babosayee",
+        "url": "https://babosayee.shop/"
+      },
+      {
+        "label": "Al-Amir Islamic Center",
+        "url": "https://www.alamiric.org/"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "period": "2026 – Present",
+      "position": "SaaS Developer & AI Automation Specialist",
+      "organization": "Independent",
+      "employment": null,
+      "description": "Building SaaS products, AI-powered applications, automation systems and digital solutions for businesses and independent clients.",
+      "overlapNote": null
+    },
+    {
+      "period": "January 2025 – June 2026",
+      "position": "Assistant Director of Engineering",
+      "organization": "Digitx LLC",
+      "employment": null,
+      "description": "Contributed to AI-powered SaaS architecture, modular full-stack platform development, generative AI integration, workflow automation, structured data pipelines, performance optimization and QA governance.",
+      "overlapNote": null
+    },
+    {
+      "period": "July 2023 – December 2024",
+      "position": "Full-Stack Developer",
+      "organization": "Digitx LLC",
+      "employment": null,
+      "description": "Developed production MERN applications, React and Next.js frontend systems, Node.js backend services, database integrations and secure APIs.",
+      "overlapNote": "Overlaps with the Quality Assurance Engineer role (July–August 2023)."
+    },
+    {
+      "period": "February 2022 – August 2023",
+      "position": "Quality Assurance Engineer",
+      "organization": "Digitx LLC",
+      "employment": null,
+      "description": "Worked on functional, regression, system, security and end-to-end testing. Developed Selenium automation frameworks and structured QA workflows.",
+      "overlapNote": "Overlaps with the Full-Stack Developer role (July–August 2023)."
+    },
+    {
+      "period": "May 2019 – March 2021",
+      "position": "WordPress Theme Developer",
+      "organization": "Quikclicks",
+      "employment": "Freelance",
+      "description": "Developed customized WordPress themes and business websites for digital projects.",
+      "overlapNote": null
+    }
+  ],
+  "recognition": {
+    "awards": {
+      "organization": "Digitx LLC",
+      "items": [
+        {
+          "title": "Best Supporting Lead Award",
+          "year": "2022"
+        },
+        {
+          "title": "All Rounder of the Year",
+          "year": "2023"
+        }
+      ]
+    },
+    "universityPartnership": {
+      "organization": "JKKU University, Mymensingh",
+      "position": "AI Partner",
+      "year": "2025",
+      "note": "Institution name used as supplied; an official institutional partnership has not been verified."
+    },
+    "internationalLearning": {
+      "event": "EV Ecosystem Learning Session",
+      "duration": "Four days",
+      "location": "Kuala Lumpur, Malaysia",
+      "organizer": "Digitx LLC",
+      "trainer": "Andrew L. Dick (Australia)",
+      "participants": "25 employees from Suraya Terengganu",
+      "role": "Represented Digitx LLC in an HR/Admin capacity. Company leadership based in New York also attended.",
+      "year": null,
+      "note": "Event year pending verification."
+    },
+    "mediaFeature": {
+      "publication": "Ajker Kotha",
+      "url": "https://ajkerkotha.online/",
+      "date": "12 October 2025",
+      "headline": "Jashore IT Park's software went to ChatGPT OpenAI platform in the United States",
+      "credit": "Lead AI Engineer — Trijeet Halder",
+      "note": "Media feature only. Not an official OpenAI endorsement, certification or partnership. Article permalink pending verification."
+    }
+  },
+  "projects": [
+    {
+      "id": "babosayee",
+      "no": "01",
+      "category": "SaaS & Business Technology",
+      "name": "Babosayee",
+      "tagline": "Flagship SaaS product",
+      "tags": [
+        "Flagship SaaS"
+      ],
+      "url": "https://babosayee.shop/",
+      "overview": "A Bangla-first business operating system designed for Bangladeshi retailers, wholesalers and small businesses.",
+      "capabilities": [
+        "Inventory management",
+        "Sales and billing",
+        "Customer management and receivables",
+        "Purchases and expenses",
+        "Accounting and reports",
+        "Multi-user business management",
+        "AI-powered business assistance",
+        "Business insights and automation"
+      ],
+      "technology": [
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+        "Docker",
+        "AI integrations"
+      ],
+      "note": null
+    },
+    {
+      "id": "al-amir-islamic-center",
+      "no": "02",
+      "category": "Client Projects",
+      "name": "Al-Amir Islamic Center",
+      "tagline": "Islamic center website with AI-assisted administration",
+      "tags": [
+        "Client project"
+      ],
+      "url": "https://www.alamiric.org/",
+      "overview": "A modern Islamic center website with prayer-time information and an AI-assisted administrative command controller.",
+      "capabilities": [
+        "Prayer-time information",
+        "AI-assisted administrative command controller"
+      ],
+      "technology": [
+        "Next.js",
+        "APIs",
+        "OpenRouter",
+        "AI integration"
+      ],
+      "note": null
+    },
+    {
+      "id": "onebrain",
+      "no": "03",
+      "category": "AI & Software Development",
+      "name": "OneBrain",
+      "tagline": "AI-focused software project",
+      "tags": [
+        "Fiverr portfolio case study"
+      ],
+      "url": null,
+      "overview": "An AI-focused software project developed for a Fiverr portfolio case study.",
+      "capabilities": [],
+      "technology": [],
+      "note": "Detailed features, technology stack and repository links pending verification."
+    },
+    {
+      "id": "local-generative-ai",
+      "no": "04",
+      "category": "AI Engineering / Personal Experiments",
+      "name": "Local Generative AI",
+      "tagline": "Local chat interfaces and locally running language models",
+      "tags": [
+        "Personal experiment"
+      ],
+      "url": null,
+      "overview": "A Python-based personal generative AI environment exploring local chat interfaces and locally running language models.",
+      "capabilities": [
+        "Local chat interfaces",
+        "Locally running language models"
+      ],
+      "technology": [
+        "Python",
+        "Local LLM tooling",
+        "Generative AI"
+      ],
+      "note": null
+    },
+    {
+      "id": "cloudflare-distributor-portal",
+      "no": "05",
+      "category": "Business Software",
+      "name": "Cloudflare Distributor Portal",
+      "tagline": "Distributor management portal",
+      "tags": [
+        "Business software"
+      ],
+      "url": null,
+      "overview": "A distributor management portal designed around supplier payables, customer receivables and partial-payment workflows. Client details are withheld as confidential.",
+      "capabilities": [
+        "Supplier payables",
+        "Customer receivables",
+        "Partial-payment workflows"
+      ],
+      "technology": [
+        "Cloudflare Workers",
+        "D1",
+        "Node.js",
+        "TypeScript"
+      ],
+      "note": null
+    }
+  ],
+  "skills": [
+    {
+      "group": "Core Engineering",
+      "items": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Node.js"
+      ]
+    },
+    {
+      "group": "SaaS & Backend",
+      "items": [
+        "REST API Development",
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Supabase",
+        "Software Architecture"
+      ]
+    },
+    {
+      "group": "AI & Automation",
+      "items": [
+        "Generative AI",
+        "AI Integration",
+        "OpenRouter",
+        "Workflow Automation",
+        "Selenium Automation",
+        "Software Testing"
+      ]
+    },
+    {
+      "group": "Infrastructure & DevOps",
+      "items": [
+        "Docker",
+        "GitHub",
+        "Kubernetes",
+        "CI/CD",
+        "DevOps"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "National University, Bangladesh",
+      "qualification": "Bachelor's degree",
+      "year": "2024",
+      "note": "Degree title and subject pending confirmation."
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Web Design & Development",
+      "provider": "Udemy",
+      "year": "2018"
+    }
+  ],
+  "languages": [
+    {
+      "name": "English"
+    }
+  ]
+}
